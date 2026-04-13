@@ -6,7 +6,7 @@
 
 ## Week 1
 
-###programmeren
+### programmeren
 | Task | Assignee | Estimate | Type |
 |------|----------|----------|------|
 | High bar implementeren | Rein | ~2 dagen | programmeren |
