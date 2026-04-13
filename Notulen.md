@@ -19,7 +19,7 @@
 ### Safwan — programmeren
 | Task | Estimate | Type |
 |------|----------|------|
-| Shader intensity-instelling toevoegen (koppeling high bar) | na high bar | programmeren |
+| Shader intensity-instelling toevoegen (koppeling hype bar) | na hype bar | programmeren |
 | Animaties correct triggeren (hyper-animatie timing) | doorlopend | programmeren |
 
 ---
