@@ -1,6 +1,125 @@
+## Sprint 1
+
+**Team:** Roy · Alex · Nicolaas · Dylan · Safwan · Rein · Marinus
+
+---
+
+## Week 1
+
+### Iedereen (concepting & planning)
+| Task | Estimate | Type |
+|------|----------|------|
+| Concepting: bepalen wat de game is + core mechanics | week 1 | concepting |
+| Discussie met team en client over richting van de game | week 1 | overleg |
+| Trello vullen en initial task breakdown maken | week 1 | planning |
+| Taken verdelen binnen het team | week 1 | organisatie |
+
+---
+
+## Week 2–3–4
+
+---
+
+## Rein — developer
+| Task | Estimate | Type |
+|------|----------|------|
+| Mobile controller app bouwen | week 2–4 | development |
+| Mobile connection met Unity via WebSockets | week 2–4 | development |
+| Game lobby manager implementeren | week 2–4 | development |
+| Game UI bouwen | week 2–4 | development |
+| Symbol scroller + input handling maken | week 2–4 | development |
+
+---
+
+## Safwan — developer
+| Task | Estimate | Type |
+|------|----------|------|
+| Symbol generator maken | week 2–4 | development |
+| Timer systeem implementeren | week 2–4 | development |
+| Hype bar voor score bouwen | week 2–4 | development |
+| Player hand shuffler met verschillende symbolen | week 2–4 | development |
+| Data-structuur opzetten voor snelle access (game data) | week 2–4 | development |
+| Round system (progressive difficulty) | week 2–4 | development |
+
+---
+
+## Marinus — developer
+| Task | Estimate | Type |
+|------|----------|------|
+| Shaders ontwikkelen (core visuals) | week 2–4 | development |
+| Fog & lighting effecten | week 2–4 | development |
+| Halftone / polka dot overlay shader | week 2–4 | development |
+| Chromatic aberration post-processing | week 2–4 | development |
+| Outline shader | week 2–4 | development |
+| Hype bar shader prototype | week 2–4 | development |
+| Lighting koppelen aan muziek BPM | week 2–4 | development |
+
+---
+
+## Roy — artist / animation
+| Task | Estimate | Type |
+|------|----------|------|
+| Concept art (vibe + characters) | week 2–4 | art |
+| Particle animations maken | week 2–4 | animatie |
+| Explosion animaties (text + disco ball) | week 2–4 | animatie |
+| Spritesheets maken van animaties | week 2–4 | art |
+| DJ / performance feel visuals ondersteunen | week 2–4 | art |
+
+---
+
+## Alex — art / UI / design
+| Task | Estimate | Type |
+|------|----------|------|
+| Art style research + style board maken | week 2–4 | design |
+| Concept art volledige game (overall stijl) | week 2–4 | design |
+| UI starter concept art | week 2–4 | UI |
+| Referentieboards karakterstijl (kleding, haar, etc.) | week 2–4 | design |
+| Crowd character concept art + variaties | week 2–4 | art |
+| Crowd silhouette (group composition) | week 2–4 | design |
+| Symbolen concept art | week 2–4 | UI |
+| Symbolen + symbolenbar concept art | week 2–4 | UI |
+| Mockup: symbols + symbol bar samen | week 2–4 | UI |
+| Timer UI uitgewerkt | week 2–4 | UI |
+| Uitwerking van symbolen + symbolenbar (final visuals) | week 2–4 | UI |
+
+**Belangrijkste focuspunten:**
+- Karakter stijl referentieboards  
+- Karakter stijl concept art  
+- Karakter sprites / crowd visuals  
+- Group silhouette van de menigte  
+- Symbolen + symbolenbar design  
+- Timer UI design  
+
+---
+
+## Nicolaas — artist / 3D
+| Task | Estimate | Type |
+|------|----------|------|
+| Character 3D model maken | week 2–4 | 3D art |
+| Character textures ontwikkelen | week 2–4 | 3D art |
+| Character concept art + kleuronderzoek | week 2–4 | art |
+| Character sheet uitwerken | week 2–4 | art |
+| 3 animaties maken (character) | week 2–4 | 3D animation |
+| Export naar Unity | week 2–4 | pipeline |
+| UI concept art + mockups | week 2–4 | design |
+| Stijlonderzoek voor 3D richting | week 2–4 | research |
+
+---
+
+## Dylan — artist / concept
+| Task | Estimate | Type |
+|------|----------|------|
+| DJ table concept & design | week 2–4 | art |
+| Speaker box design | week 2–4 | art |
+| Hype bar concept art | week 2–4 | UI |
+| Extra concept art (vibe / stage / props) | week 2–4 | art |
+
+---
+
+
 ## Sprint 2
 
-**Team:** Roy · Alex · Nicolaas · Dylan  
+**Team:** Roy · Alex · Nicolaas · Dylan · Safawn · Rein · Marinus
 
 ---
 
