@@ -72,7 +72,7 @@
 
 
 
-# Sprint Retrospective Verslag
+# Sprint 1 Retrospective Verslag
 
 **Datum:** 13 april 2026  
 **Type:** Sprint Retrospective  
