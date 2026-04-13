@@ -6,16 +6,28 @@
 
 ## Week 1
 
-### programmeren
-| Task | Assignee | Estimate | Type |
-|------|----------|----------|------|
-| High bar implementeren | Rein | ~2 dagen | programmeren |
-| Telefoon UI bouwen | Rein | ~3 dagen | programmeren |
-| Lane-wisseling mechanics + dynamisch aanmaken | Rein | doorlopend | programmeren |
-| Shader intensity-instelling toevoegen | Safwan | na high bar | programmeren |
-| Player-identifier lijnen + visuele feedback | Rein | ~1 dag | programmeren |
-| Animaties correct triggeren (hyper-animatie timing) | Safwan | doorlopend | programmeren |
-| Lighting verbeteren | Marinus| nvt. | programmeren |
+### Rein — programmeren
+| Task | Estimate | Type |
+|------|----------|------|
+| High bar implementeren | ~2 dagen | programmeren |
+| Telefoon UI bouwen | ~3 dagen | programmeren |
+| Lane-wisseling mechanics + dynamisch aanmaken | doorlopend | programmeren |
+| Player-identifier lijnen + visuele feedback | ~1 dag | programmeren |
+
+---
+
+### Safwan — programmeren
+| Task | Estimate | Type |
+|------|----------|------|
+| Shader intensity-instelling toevoegen (koppeling high bar) | na high bar | programmeren |
+| Animaties correct triggeren (hyper-animatie timing) | doorlopend | programmeren |
+
+---
+
+### Marinus — programmeren
+| Task | Estimate | Type |
+|------|----------|------|
+| Lighting verbeteren | nvt. | programmeren |
 
 ---
 
