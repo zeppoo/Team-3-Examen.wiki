@@ -5,9 +5,9 @@
 <pre><code>&lt;naam&gt;-&lt;onderwerp&gt;
 </code></pre>
 <p><strong>Voorbeelden:</strong></p>
-<pre><code>jan/login-fix
-sara/product-page-redesign
-tom/api-auth-refactor
+<pre><code>pietertje-character-animation-implement
+sara-lighting-test
+tom-gameplay-fix
 </code></pre>
 <p>Gebruik lowercase en koppeltekens (geen spaties of underscores).</p>
 <hr>
@@ -15,7 +15,7 @@ tom/api-auth-refactor
 <p>Branches worden primair gebruikt als <strong>persoonlijke werkomgeving</strong> — voor het testen, ontwikkelen, en uitproberen van wijzigingen zonder de gedeelde codebase te beïnvloeden.</p>
 <hr>
 <h2>Commit-naamgeving</h2>
-<p>Gebruik duidelijke, beschrijvende commit-berichten in de gebiedende wijs (imperatief):</p>
+<p>Gebruik duidelijke, beschrijvende commit-berichten:</p>
 <pre><code>Add login validation
 Fix broken image link on homepage
 Refactor API response handler
@@ -51,19 +51,20 @@ develop     ← actieve ontwikkeling, wordt getest voor merge naar main
 <p>Als er een merge conflict ontstaat:</p>
 <ol>
 <li>Haal de laatste versie van <code>develop</code> op in jouw branch:
-<pre><code class="language-bash">git fetch origingit merge origin/develop
+<pre><code class="language-bash">git fetch origin
+git merge origin/develop
 </code></pre></li>
 <li>Los de conflicten op in jouw editor</li>
 <li>Commit de opgeloste bestanden</li>
 <li>Push jouw branch en maak (of update) de PR</li>
 </ol>
-<p>Neem bij twijfel contact op met de repo owner voordat je mergt.</p>
+<p>Neem bij twijfel contact op met de repo owner voordat je merged.</p>
 <hr>
 <h2>Verantwoordelijkheden</h2>
 
 Rol | Verantwoordelijkheid
 -- | --
-Ontwikkelaar | Eigen branch bijhouden, PR aanmaken, conflicten oplossen
+Developer | Eigen branch bijhouden, PR aanmaken, conflicten oplossen
 Repo owner | PR's reviewen en goedkeuren, develop en main beheren
 
 
@@ -71,17 +72,16 @@ Repo owner | PR's reviewen en goedkeuren, develop en main beheren
 <h2>Welke assets worden gecommit?</h2>
 <p>Commit wél:</p>
 <ul>
-<li>Broncode (<code>.js</code>, <code>.ts</code>, <code>.html</code>, <code>.css</code>, etc.)</li>
-<li>Configuratiebestanden (<code>.env.example</code>, <code>package.json</code>, etc.)</li>
+<li>Source Code</li>
+<li>Config files (<code>.env.example</code>, <code>package.json</code>, etc.)</li>
 <li>Documentatie (<code>README.md</code>, wiki-pagina's)</li>
-<li>Kleine afbeeldingen die direct bij de code horen (iconen, logo's &lt; ~500 KB)</li>
+<li>Kleine afbeeldingen die direct bij de code horen (icons, logo's &lt; ~500 KB)</li>
 </ul>
 <p>Commit <strong>niet</strong>:</p>
 <ul>
 <li>Grote media-bestanden (video, hoge-resolutie afbeeldingen, 3D-assets)</li>
-<li>Gegenereerde bestanden (<code>/dist</code>, <code>/build</code>, <code>node_modules</code>)</li>
-<li>Persoonlijke of gevoelige configuratie (<code>.env</code> met echte credentials)</li>
-<li>IDE-specifieke bestanden (<code>.vscode/</code>, <code>.idea/</code>)</li>
+<li>Builds (<code>/dist</code>, <code>/build</code>, <code>node_modules</code>)</li>
+<li>IDE bestanden (<code>.vscode/</code>, <code>.idea/</code>)</li>
 </ul>
 <p>Zorg dat deze uitgesloten zijn via <code>.gitignore</code>.</p>
 <hr>
