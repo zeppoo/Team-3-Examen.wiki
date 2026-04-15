@@ -1,5 +1,4 @@
 <html><head></head><body><h1>Git Conventies</h1>
-<p>Deze pagina beschrijft hoe wij werken met Git: naamgeving, branches, merging, verantwoordelijkheden, en asset-beheer.</p>
 <hr>
 <h2>Branch-naamgeving</h2>
 <p>Elke branch begint met de naam van de ontwikkelaar, gevolgd door een korte beschrijving van het onderwerp:</p>
