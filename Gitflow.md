@@ -2,7 +2,7 @@
 <hr>
 <h2>Branch-naamgeving</h2>
 <p>Elke branch begint met de naam van de ontwikkelaar, gevolgd door een korte beschrijving van het onderwerp:</p>
-<pre><code>&lt;naam&gt;/&lt;onderwerp&gt;
+<pre><code>&lt;naam&gt;-&lt;onderwerp&gt;
 </code></pre>
 <p><strong>Voorbeelden:</strong></p>
 <pre><code>jan/login-fix
