@@ -128,7 +128,6 @@
 ### Rein — programmeren
 | Task | Estimate | Type |
 |------|----------|------|
-| High bar implementeren | ~2 dagen | programmeren |
 | Telefoon UI bouwen | ~3 dagen | programmeren |
 | Lane-wisseling mechanics + dynamisch aanmaken | doorlopend | programmeren |
 | Player-identifier lijnen + visuele feedback | ~1 dag | programmeren |
@@ -140,13 +139,16 @@
 |------|----------|------|
 | Shader intensity-instelling toevoegen (koppeling hype bar) | na hype bar | programmeren |
 | Animaties correct triggeren (hyper-animatie timing) | doorlopend | programmeren |
+| Hype bar implementeren | ~2 dagen | programmeren |
 
 ---
 
 ### Marinus — programmeren
 | Task | Estimate | Type |
 |------|----------|------|
-| Lighting verbeteren | nvt. | programmeren |
+| Lighting verbeteren | nvt. | game development |
+| Hypebar shader afmaken | nvt | game development|
+| 2D Character implentatie | nvt | game development | 
 
 ---
 
