@@ -1,1 +1,1 @@
-Plaats hier de link naar jullie planning agile planning
+(https://trello.com/b/9EecURzA/sequenceparty-exa3)
