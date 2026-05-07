@@ -155,3 +155,148 @@ Wanneer alles:
 - Correct werkt
 - Getest is
 - Gepolijst is
+
+
+## 9. Development Pipeline (Iteratief)
+
+### 9.1 Team Discussie & Taakverdeling
+Het development proces begint met een gezamenlijke bespreking met het hele team.
+
+**Doelen:**
+- Bespreken wat er moet gebeuren
+- Features en requirements bepalen
+- Rollen verdelen
+- Beslissen wie wat ontwerpt
+- Prioriteiten stellen
+
+**Output:**  
+Duidelijke taakverdeling + project scope
+
+---
+
+### 9.2 User Stories
+Na de eerste bespreking worden user stories opgesteld om functionaliteiten en gebruikersdoelen concreet te maken.
+
+**Doel:**
+- Features vertalen naar development taken
+- Gebruikersbehoeften definiëren
+- Scope structureren
+- Prioriteiten bepalen
+
+**Voorbeelden:**
+- Als speler wil ik kunnen bewegen zodat ik de wereld kan verkennen  
+- Als speler wil ik duidelijke UI feedback zodat ik informatie begrijp  
+
+---
+
+### 9.3 Planning & Voorbereiding
+Alle ideeën worden vervolgens uitgewerkt in een concreet plan.
+
+**Pipeline:**
+1. Planning op papier uitwerken  
+2. Systems en mechanics uitschrijven  
+3. Wireframes / flowcharts maken  
+4. Technische haalbaarheid controleren  
+
+**Output:**  
+Development roadmap
+
+---
+
+### 9.4 Brainstorm Fase
+In deze fase worden creatieve en technische oplossingen onderzocht.
+
+**Focus:**
+- Gameplay ideeën
+- Mechanica
+- UX flow
+- Design oplossingen
+- Technische aanpak
+- Mogelijke risico’s
+
+**Doel:**  
+De beste richting bepalen vóór productie
+
+---
+
+### 9.5 Prototype Ontwikkeling
+Een eerste prototype wordt gebouwd om te controleren of het concept daadwerkelijk werkt.
+
+**Doelen:**
+- Core gameplay testen
+- Functionaliteit controleren
+- Systems valideren
+- Technische haalbaarheid bewijzen
+
+**Belangrijk:**
+- Functionaliteit boven afwerking
+- Snel itereren
+- Problemen vroeg ontdekken
+
+---
+
+### 9.6 Testing & User Testing
+Wanneer het prototype werkt, volgt testing.
+
+**Soorten tests:**
+- Interne tests
+- Gameplay tests
+- Bug testing
+- User testing (indien nodig)
+
+**Doel:**
+- Werkt het technisch?
+- Begrijpt de gebruiker het?
+- Is de feature effectief?
+- Zijn er problemen?
+
+---
+
+### 9.7 Feedback Verzamelen
+Na testing wordt feedback verzameld van alle relevante partijen.
+
+**Bronnen:**
+- Teamleden
+- Leads
+- Testers
+- Gebruikers
+
+**Focus:**
+- Gameplay
+- Bugs
+- UX
+- Performance
+- Design keuzes
+
+**Output:**  
+Lijst met verbeterpunten
+
+---
+
+### 9.8 Updates & Iteraties
+Op basis van feedback worden aanpassingen gedaan.
+
+**Pipeline:**
+1. Problemen analyseren  
+2. Features verbeteren  
+3. Bugs oplossen  
+4. User experience aanpassen  
+5. Opnieuw testen  
+
+**Belangrijk:**  
+Dit proces kan meerdere keren worden herhaald totdat de kwaliteit voldoet.
+
+---
+
+### 9.9 Polish
+In de laatste fase wordt alles verfijnd.
+
+**Focus:**
+- Visual polish
+- UX verbeteringen
+- Performance optimalisatie
+- Bug fixing
+- Consistentie binnen projectstijl
+
+**Doel:**  
+Een stabiel, gebruiksvriendelijk en afgewerkt eindproduct opleveren
