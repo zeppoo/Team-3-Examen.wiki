@@ -1,6 +1,6 @@
 ## Sprint 1
 
-**Team:** Roy · Alex · Nicolaas · Dylan · Safwan · Rein · Marinus
+**Team:** Roy · Shannon· Nicolaas · Dylan · Safwan · Rein · Marinus
 
 ---
 
@@ -67,7 +67,7 @@
 
 ---
 
-## Alex — art / UI / design
+## Shannon— art / UI / design
 | Task | Estimate | Type |
 |------|----------|------|
 | Art style research + style board maken | week 2–4 | design |
@@ -119,7 +119,7 @@
 
 ## Sprint 2
 
-**Team:** Roy · Alex · Nicolaas · Dylan · Safawn · Rein · Marinus
+**Team:** Roy · Shannon· Nicolaas · Dylan · Safawn · Rein · Marinus
 
 ---
 
@@ -152,14 +152,14 @@
 
 ---
 
-### Alex — design / UI
+### Shannon— design / UI
 | Task | Assignee | Estimate | Type |
 |------|----------|----------|------|
-| Scratchpad-iconen verfijnen (pijlen, uitlijning) | Alex | ~1 dag | design |
-| Telefoon UI — knop + slider scratchpad | Alex | ~2 dagen | design |
-| Instrument-iconen hergebruiken als player-identifier | Alex | ~0,5 dag | design |
-| Mockup telefoon-scherm maken voor Nicolaas | Alex | ~0,5 dag | design |
-| Karakter-variaties (als tijd over) | Alex | — | art |
+| Scratchpad-iconen verfijnen (pijlen, uitlijning) | Shannon| ~1 dag | design |
+| Telefoon UI — knop + slider scratchpad | Shannon | ~2 dagen | design |
+| Instrument-iconen hergebruiken als player-identifier | Shannon| ~0,5 dag | design |
+| Mockup telefoon-scherm maken voor Nicolaas | Shannon| ~0,5 dag | design |
+| Karakter-variaties (als tijd over) | Shannon| — | art |
 
 ---
 
@@ -187,7 +187,7 @@
 | Meeting-notities omzetten naar eerste-persoon schrijfstijl | heel team | week 2 | documentatie |
 | User stories schrijven en reviewen | heel team | week 2 | documentatie |
 | Concepten-document bijwerken (waarom-beslissingen vastleggen) | heel team | week 2 | documentatie |
-| Old one-pagers zombie-project opzoeken & delen (Alex) | Alex | week 2 | documentatie |
+| Old one-pagers zombie-project opzoeken & delen (Shannon) | Shannon| week 2 | documentatie |
 
 
 
