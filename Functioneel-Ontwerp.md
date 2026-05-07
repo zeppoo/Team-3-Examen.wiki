@@ -1,30 +1,49 @@
 ## Spelverloop
 
-Het spel begint met het scannen van een QR-code. Zodra je deze hebt gescand, kom je in de lobby terecht. Hier kies je een kleur en maak je je klaar om te starten.
+Het spel begint met het scannen van een QR-code. Zodra je deze hebt gescand, kom je in de lobby terecht. Hier maken twee spelers zich klaar om te starten.
+
+Aan het begin van het spel krijgt iedere speler een unieke rol:
+
+- **Speler A** bestuurt de rijstroken en bepaalt op welke baan Speler B zich bevindt.
+- **Speler B** speelt het ritmespel en voert de juiste input uit op basis van de symbolen.
+
+Na elke ronde wisselen de rollen, zodat beide spelers afwisselend beide verantwoordelijkheden ervaren.
 
 ## Gameplay
 
-- Het aantal banen in het spel is gelijk aan het aantal actieve spelers, plus één extra baan.
-- Zodra het spel begint, komen symbolen in beweging over de banen.
-- Je telefoon fungeert als controller:
-  - Je kunt eenvoudig wisselen tussen banen.
-  - Je kunt acties uitvoeren door op knoppen te tikken.
+Het spel speelt zich af over drie rijstroken en maakt gebruik van dezelfde symbolen als in de huidige versie.
+
+- Speler A bestuurt actief de positie van Speler B tussen de drie rijstroken.
+- Speler B focust zich volledig op timing, ritme en correcte input.
+- Symbolen bewegen over de rijstroken zodra het spel begint.
+- De telefoon fungeert als controller:
+  - Speler A wisselt tussen rijstroken
+  - Speler B voert acties uit via ritmische input
+
+Succes hangt af van goede coördinatie tussen rijstrookbesturing en ritmische precisie.
 
 ## Samenwerking
 
-Het spel draait om samenwerking en timing:
+Het spel draait volledig om samenwerking, communicatie en timing:
 
-- Stem je ritme zorgvuldig af op dat van je teamgenoten.
-- Soms verschijnen er symbolen op een lege baan.
-  - Op dat moment is communicatie essentieel.
-  - Spreek snel af wie welke baan overneemt.
-  - Wissel actief tussen de banen die je bestuurt om alles onder controle te houden.
+- Speler A moet strategisch bepalen welke rijstrook gebruikt wordt.
+- Speler B moet nauwkeurig reageren op de symbolen binnen die rijstrook.
+- Beide spelers moeten constant communiceren om fouten te voorkomen.
+- Omdat de rollen na iedere ronde wisselen, moeten beide spelers beide onderdelen beheersen.
+
+Goede samenwerking is essentieel om verder te komen.
 
 ## Progressie
 
 Elke ronde wordt uitdagender:
 
-- De snelheid en complexiteit nemen toe.
-- Hoe beter jullie presteren, hoe hoger de **hypebalk** stijgt.
+- De snelheid en moeilijkheid nemen toe
+- Timing wordt belangrijker
+- Samenwerking wordt intensiever
 
-Blijf gefocust, werk samen en houd het tempo bij om steeds verder te komen!
+Er is een win- en verliesmechanisme toegevoegd:
+
+- Bij het missen van een vooraf bepaald aantal punten verschijnt een game-over-scherm
+- Wanneer ronde 10 wordt bereikt, winnen de spelers het spel
+
+Blijf gefocust, wissel effectief van rol en werk samen om alle rondes te overleven.
