@@ -431,7 +431,7 @@ Resultaat:
 
 ---
 
-# Sprint 3 – Stand-ups & Stand-downs
+# Stand-ups & Stand-downs
 
 ## 17/03/2026
 Stand-up:
