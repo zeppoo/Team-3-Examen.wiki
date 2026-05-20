@@ -1,348 +1,502 @@
+# Project Documentation
+
+---
+
+# Sprint 1
+
+Wij kregen de opdracht om een coöperatief spel te ontwikkelen dat een breed publiek aanspreekt. Het spel moet dus makkelijk te leren en te spelen zijn, zodat het voor iedereen toegankelijk is. Dit betekent dat het spel simpel, maar toch leuk moet zijn; we moeten een balans vinden tussen beide.
+
+---
+
+## Onderzoek naar (Netflix) spellen
+
+Aan de hand van deze eisen zijn we meteen begonnen met brainstormen. Als eerste hebben we games via Netflix gespeeld. Deze waren competitief, maar dit gaf ons een goed idee van de mobiele controller en hoe party games op Netflix in elkaar gezet worden. Iedere speler heeft een eigen karakter of symbool; dit is meestal ook aangegeven met een kleur. De knoppen zijn in de meeste gevallen voor iedereen hetzelfde en simpel weergegeven. Als je bijvoorbeeld aan een knop moet draaien om rond te lopen, beweegt deze naar de plek waarop je tikt op je scherm, zodat je niet mis tikt.
+
+Het verbinden verliep door middel van een QR-code. Na verbinding te hebben gemaakt kon je alle spelers in de lobby zien en konden de spelers zichzelf een naam geven. Hierna volgde een korte instructie en begon je daarna met de gameplay. Afhankelijk van het spel werd het spel af en toe stopgezet om kort uit te leggen wat de speler moest doen.
+
+Aan de hand van deze eisen zijn we meteen begonnen met brainstormen. Bestaande games die bij ons opkwamen waren onder andere Jackbox en Overcooked.
+
+---
+
+## Een game-idee verzinnen
+
+Het eerste concept waar we op uitkwamen was een gezamenlijke typing game geïnspireerd door Bloodtypers.
+
+Denk hierbij aan zombies die op je aflopen en een woord op zich dragen dat je dan samen met een ander moet typen om zo de zombie te verslaan.
+
+Hoewel het idee erg leuk is, kwamen we er bij het onderzoeken achter dat:
+- gezamenlijk één woord typen snel verwarrend zou worden
+- individueel typen niet coöperatief genoeg was
+
+Daarom zijn we verder gegaan met sequentie gameplay ideeën zoals:
+- vertaler voor aliens
+- vreemde symbolen invoeren
+- boks combo game
+- DJ/disco rhythm game
+
+---
+
+## De visuele stijl bepalen
+
+Elke artist maakt een eigen moodboard en stijlbord.
+
+Daarna:
+- samenvoegen van ideeën
+- bespreken met developers
+- kiezen van art direction
+- verwerken in stijlgids
+
+---
+
+## Concepten naar opdrachtgever
+
+We sturen:
+- PDF concept
+- concept art
+- iteraties
+- onderbouwing keuzes
+- voorkeuren team
+
+---
+
+## Prototype planning
+
+- speelbaar prototype
+- focus op core gameplay
+- feedback verzamelen
+- balans art/gameplay
+
+---
+
+## Definitieve richting
+
+Na feedback: **DJ / disco game**
+
+### Gameplay
+- symbolen verschijnen
+- spelers voeren samen inputs uit
+- timing bepaalt succes
+- hypebar vult op
+
+### Doel
+- hypebar vullen
+- publiek tevreden houden
+
+---
+
+## Uitbreiding
+- nieuwe clubs
+- muziek packs
+- moeilijkheidsgraad
+- extra symbols
+- meer spelers
+
+---
+
+## Sprint 1 planning
+
+### Concept art
+- artstyle
+- omgeving
+- characters
+- UI
+- player character
+- mobile UI
+
+### Assets
+- character sheet
+- crowd character
+- 3D blockout
+- UI prototype
+- working prototype
+
+---
+
+## Prioriteiten
+
+Must:
+- prototype
+- UI
+- player character
+- scene blockout
+
+Nice:
+- particles
+- animaties
+- 3D model
+- rigging
+- extra crowd
+
+---
+
+# Sprint 2
+
+## Feedback
+- niet coöperatief genoeg
+- spelers kunnen solo spelen
+
+---
+
+## Probleem
+- geen echte samenwerking
+- geen communicatie nodig
+
+---
+
+## Ideeën
+- dubbele input
+- chain system
+- spam events
+- asymmetrische info
+- free role system
+
+---
+
+## Lane system (gekozen)
+
+- lanes = players + 1
+- spelers wisselen lanes
+- samenwerking vereist
+
+---
+
+## Lane events
+- lane switches
+- visuele shifts
+- penalty idle
+
+---
+
+## Controller redesign
+- 1 knop systeem
+- swipe up/down = lane switch
+- DJ slider
+
+---
+
+## UI
+- scratchpad
+- slider lanes
+- settings via slider
+
+---
+
+## Feedback system
+- vibration
+- colors per player
+- visual feedback
+
+---
+
+## Sprint 2 planning
+- lane system
+- UI mockups
+- controller prototype
+- hypebar
+- events
+
+---
+
+# Sprint 3
+
+## Feedback
+- nog steeds geen echte co-op
+- communicatie ontbreekt
+
+---
+
+## Nieuwe richting
+- speler 1: lanes
+- speler 2: timing
+
+---
+
+## UI issues
+- UI te klein
+- onleesbaar
+
+---
+
+## Fix
+- grotere UI
+- betere timing feedback
+
+---
+
+## Technisch probleem
+- lag input delay
+
+---
+
+## Features
+- win/lose
+- hypebar
+- particles
+- camera movement
+- intro
+- crowd expansion
+
+---
+
+# Laatste sprint
+
+## Belangrijk
+- win/lose
+- UI sequence bars
+- lag fix
+- hypebar
+- camera
+- particles
+
+---
+
+## Art
+- UI final
+- characters back
+- logo
+- colors
+- crowd
+
+---
+
+## Documentatie
+- GA & GD
+- wiki
+- README
+- stijlguide
+
+---
+
+# Retrospectives
+
 ## Sprint 1
-
-**Team:** Roy · Shannon· Nico · Dylan · Safwan · Rein · Marinus
-
----
-
-## Week 1
-
-### Iedereen (concepting & planning)
-| Task | Estimate | Type |
-|------|----------|------|
-| Concepting: bepalen wat de game is + core mechanics | week 1 | concepting |
-| Discussie met team en client over richting van de game | week 1 | overleg |
-| Trello vullen en initial task breakdown maken | week 1 | planning |
-| Taken verdelen binnen het team | week 1 | organisatie |
-
----
-
-## Week 2–3–4
-
----
-
-## Rein — developer
-| Task | Estimate | Type |
-|------|----------|------|
-| Mobile controller app bouwen | week 2–4 | development |
-| Mobile connection met Unity via WebSockets | week 2–4 | development |
-| Game lobby manager implementeren | week 2–4 | development |
-| Game UI bouwen | week 2–4 | development |
-| Symbol scroller + input handling maken | week 2–4 | development |
-
----
-
-## Safwan — developer
-| Task | Estimate | Type |
-|------|----------|------|
-| Symbol generator maken | week 2–4 | development |
-| Timer systeem implementeren | week 2–4 | development |
-| Hype bar voor score bouwen | week 2–4 | development |
-| Player hand shuffler met verschillende symbolen | week 2–4 | development |
-| Data-structuur opzetten voor snelle access (game data) | week 2–4 | development |
-| Round system (progressive difficulty) | week 2–4 | development |
-
----
-
-## Marinus — developer
-| Task | Estimate | Type |
-|------|----------|------|
-| Shaders ontwikkelen (core visuals) | week 2–4 | development |
-| Fog & lighting effecten | week 2–4 | development |
-| Halftone / polka dot overlay shader | week 2–4 | development |
-| Chromatic aberration post-processing | week 2–4 | development |
-| Outline shader | week 2–4 | development |
-| Hype bar shader prototype | week 2–4 | development |
-| Lighting koppelen aan muziek BPM | week 2–4 | development |
-
----
-
-## Roy — artist / animation
-| Task | Estimate | Type |
-|------|----------|------|
-| Concept art (vibe + characters) | week 2–4 | art |
-| Particle animations maken | week 2–4 | animatie |
-| Explosion animaties (text + disco ball) | week 2–4 | animatie |
-| Spritesheets maken van animaties | week 2–4 | art |
-| DJ / performance feel visuals ondersteunen | week 2–4 | art |
-
----
-
-## Shannon— art / UI / design
-| Task | Estimate | Type |
-|------|----------|------|
-| Art style research + style board maken | week 2–4 | design |
-| Concept art volledige game (overall stijl) | week 2–4 | design |
-| UI starter concept art | week 2–4 | UI |
-| Referentieboards karakterstijl (kleding, haar, etc.) | week 2–4 | design |
-| Crowd character concept art + variaties | week 2–4 | art |
-| Crowd silhouette (group composition) | week 2–4 | design |
-| Symbolen concept art | week 2–4 | UI |
-| Symbolen + symbolenbar concept art | week 2–4 | UI |
-| Mockup: symbols + symbol bar samen | week 2–4 | UI |
-| Timer UI uitgewerkt | week 2–4 | UI |
-| Uitwerking van symbolen + symbolenbar (final visuals) | week 2–4 | UI |
-
-**Belangrijkste focuspunten:**
-- Karakter stijl referentieboards  
-- Karakter stijl concept art  
-- Karakter sprites / crowd visuals  
-- Group silhouette van de menigte  
-- Symbolen + symbolenbar design  
-- Timer UI design  
-
----
-
-## Nico— artist / 3D
-| Task | Estimate | Type |
-|------|----------|------|
-| Character 3D model maken | week 2–4 | 3D art |
-| Character textures ontwikkelen | week 2–4 | 3D art |
-| Character concept art + kleuronderzoek | week 2–4 | art |
-| Character sheet uitwerken | week 2–4 | art |
-| 3 animaties maken (character) | week 2–4 | 3D animation |
-| Export naar Unity | week 2–4 | pipeline |
-| UI concept art + mockups | week 2–4 | design |
-| Stijlonderzoek voor 3D richting | week 2–4 | research |
-
----
-
-## Dylan — artist / concept
-| Task | Estimate | Type |
-|------|----------|------|
-| DJ table concept & design | week 2–4 | art |
-| Speaker box design | week 2–4 | art |
-| Hype bar concept art | week 2–4 | UI |
-| Extra concept art (vibe / stage / props) | week 2–4 | art |
-
----
-
+- gameplay goed
+- meer co-op nodig
+- UI eenvoudiger
 
 ## Sprint 2
+- art sterk
+- UI te klein
+- lag probleem
+- samenwerking mist
 
-**Team:** Roy · Shannon· Nico· Dylan · Safawn · Rein · Marinus
-
----
-
-## Week 1
-
-### Rein — programmeren
-| Task | Estimate | Type |
-|------|----------|------|
-| Telefoon UI bouwen | ~3 dagen | programmeren |
-| Lane-wisseling mechanics + dynamisch aanmaken | doorlopend | programmeren |
-| Player-identifier lijnen + visuele feedback | ~1 dag | programmeren |
+## Sprint 3
+- UI verbeteren
+- echte co-op nodig
 
 ---
 
-### Safwan — programmeren
-| Task | Estimate | Type |
-|------|----------|------|
-| Shader intensity-instelling toevoegen (koppeling hype bar) | na hype bar | programmeren |
-| Animaties correct triggeren (hyper-animatie timing) | doorlopend | programmeren |
-| Hype bar implementeren | ~2 dagen | programmeren |
+# Stand-ups & Stand-downs
 
 ---
 
-### Marinus — programmeren
-| Task | Estimate | Type |
-|------|----------|------|
-| Lighting verbeteren | nvt. | game development |
-| Hypebar shader afmaken | nvt | game development|
-| 2D Character implentatie | nvt | game development | 
+## 17/03/2026
+Stand-up: Start concepting, stijlgids, GA document, usertests, CGI  
+Stand-down: GA doc, stijlgids, feedback verwerkt  
+Aanwezig: Dylan, Shannon, Rein  
+Afwezig: Roy, Nico, Safwan, Marinus
 
 ---
 
-### Shannon— design / UI
-| Task | Assignee | Estimate | Type |
-|------|----------|----------|------|
-| Scratchpad-iconen verfijnen (pijlen, uitlijning) | Shannon| ~1 dag | design |
-| Telefoon UI — knop + slider scratchpad | Shannon | ~2 dagen | design |
-| Instrument-iconen hergebruiken als player-identifier | Shannon| ~0,5 dag | design |
-| Mockup telefoon-scherm maken voor Nico| Shannon| ~0,5 dag | design |
-| Karakter-variaties (als tijd over) | Shannon| — | art |
+## 18/03/2026
+Stand-up: game research, stijl, tech stack  
+Stand-down: concept, styleboards, mail klant, GA setup  
+Aanwezig: iedereen
 
 ---
 
-### Nico— art
-| Task | Assignee | Estimate | Type |
-|------|----------|----------|------|
-| Nieuw room-/kamer-concept (simpele mock) | Nico| week 1 | art |
-| Telefoon-scherm mockup (alleen telefoon) | Nico | week 1 | art |
+## 19/03/2026
+Stand-up: prototype connectie, symbol generator  
+Stand-down: shaders, UI, webapp, APK, Unity setup
 
 ---
 
-### Roy / Dylan — animaties
-| Task | Assignee | Estimate | Type |
-|------|----------|----------|------|
-| Crowd squiggle-animaties afpolitoeren | Roy | doorlopend | animatie |
-| Karakter terug in game (na Nico-mockup) | Roy + Dylan | week 1 eind | programmeren |
-| Dubbel-actie feedback visualiseren (ideeën schetsen) | Roy | nvt. | design |
+## 20/03/2026
+Stand-up: mobile app, websockets, DJ concept  
+Stand-down: shaders, UI, concept art
 
 ---
 
-## Week 2 — documentatie
-
-| Task | Assignee | Estimate | Type |
-|------|----------|----------|------|
-| Meeting-notities omzetten naar eerste-persoon schrijfstijl | heel team | week 2 | documentatie |
-| User stories schrijven en reviewen | heel team | week 2 | documentatie |
-| Concepten-document bijwerken (waarom-beslissingen vastleggen) | heel team | week 2 | documentatie |
-| Old one-pagers zombie-project opzoeken & delen (Shannon) | Shannon| week 2 | documentatie |
-
-
-
-
-
-# Sprint 1 Retrospective Verslag
-
-**Datum:** 13 april 2026  
-**Type:** Sprint Retrospective  
+## 23/03/2026
+Stand-up: shader test, UI, gameplay  
+Stand-down: score system, crowd art
 
 ---
 
-##  Wat ging goed
-
-### Communicatie & Samenwerking
-- De communicatie is aanzienlijk verbeterd ten opzichte van de vorige sprint.
-- Het team heeft een gedeeld begrip van het spelconcept vastgesteld: iedereen weet wat de game gaat worden.
-- Overleg verloopt soepel en iedereen doet actief mee.
-- Feedback via Discord werkt goed: concepten worden gedeeld, feedback wordt gegeven en aanpassingen worden doorgevoerd.
-
-### Techniek
-- De mobiele app-koppeling met de computer is opgezet en snel werkend gemaakt.
-- Ondanks uitdagingen met veilige verbindingen zijn oplossingen gevonden.
-- De demo is samengesteld vanuit de beschikbare game-onderdelen en assets.
-
-### Art
-- Er is veel artwork geproduceerd in korte tijd.
-- Het art-feedbackproces via Discord functioneert goed.
+## 24/03/2026
+Stand-up: documentatie
 
 ---
 
-## Wat beter kan
-
-### Zichtbaarheid van voortgang
-- Teamleden delen tussentijdse resultaten te weinig.
-- Voorbeeld: een nieuwe shader wordt gebouwd, maar de rest van het team ziet het resultaat niet.
-
-**Actie:**
-- Vaker screenshots of korte updates delen in Discord.
+## 25/04/2026
+Stand-up: assets, shaders, UI  
+Stand-down: crowd, particles, multiplayer
 
 ---
 
-### Git Flow
-- Niet iedereen werkt actief met Git.
-- Branches raken soms te ver achter op `develop`, wat merge-conflicten veroorzaakt.
-
-**Afgesproken werkwijze:**
-- Iedereen werkt op zijn eigen branch.
-- Aan het einde van elke dag wordt alles gepusht naar de eigen branch.
-- Regelmatig (niet per se dagelijks) wordt de eigen branch gemerged met `develop`.
-- Bij merge-conflicten lossen ontwikkelaars deze op (niet het art-team).
+## 26/03/2026
+Stand-up: UI, Trello, assets  
+Stand-down: shaders, blockout
 
 ---
 
-### Code Conventies
-- Code-conventies worden niet consistent gevolgd.
-- De linter lijkt niet correct geconfigureerd of werkt niet voor iedereen.
-
-**Actie:**
-- Linter correct instellen en controleren of deze voor iedereen werkt.
+## 27/03/2026
+Stand-up: prototype, UI, shaders  
+Stand-down: lobby, crowd
 
 ---
 
-### Documentatie
-- Documentatie heeft onvoldoende aandacht gekregen.
-
-**Actie:**
-- Meer aandacht besteden aan documentatie in de komende sprint.
+## 30/03/2026
+Stand-up: UI, effects, models  
+Stand-down: sprites, UI polish
 
 ---
 
-### Art-taakverdeling
-- Momenteel doet één persoon circa 80% van het artwork.
-
-**Actie:**
-- Volgende week samen art-taken beter verdelen, zodat iedereen een duidelijk aandeel heeft.
+## 31/03/2026
+Stand-up: documentatie
 
 ---
 
-##  Actiepunten
-
-| # | Actie | Eigenaar |
-|---|------|----------|
-| 1 | Vaker screenshots en updates delen in Discord | Art-team |
-| 2 | Dagelijks pushen naar eigen branch; regelmatig mergen met `develop` | Iedereen |
-| 3 | Linter correct instellen en controleren | Ontwikkelaars |
-| 4 | Documentatie bijhouden | Iedereen |
-| 5 | Art-taken herverdelen in gezamenlijke sessie | Heel team |
+## 01/04/2026
+Stand-up: animations, UI  
+Stand-down: scene polish
 
 ---
 
-##  Overig
-
-- De motivatievermindering tijdens de vakantieweek was begrijpelijk en niet structureel.
-- De komende twee weken zijn volledig beschikbaar voor ontwikkeling.
-- De algehele teamdynamiek is positief; de meeste verbeterpunten uit vorige sprints zijn al opgepakt.
+## 02/04/2026
+Stand-up: multiplayer, gameplay  
+Stand-down: full system working
 
 ---
 
-##  Volgende stap
-- Sprint-kaartjes aanmaken op basis van bovenstaande actiepunten.
-
-# Sprint 2 Retrospective Verslag
-
-**Datum:** 24 april 2026  
-**Type:** Sprint Retrospective  
+## 07/04/2026
+Stand-up: explosion animation
 
 ---
 
-## Wat ging goed
-
-### Communicatie & Samenwerking
-- De communicatie tussen het art-team en de developers verliep goed tijdens deze sprint.
-- Er was een sterke samenwerking tussen beide disciplines, waardoor ideeën en feedback snel konden worden uitgewisseld.
-- De samenhorigheid binnen het team werd als positief ervaren.
-- Teamleden hielpen elkaar waar nodig en werkten gezamenlijk aan oplossingen.
-
-### Visuals & Art
-- Het team is erg tevreden over de visuele uitstraling van de game.
-- De stijl en presentatie sluiten goed aan bij het oorspronkelijke concept en geven vertrouwen in de verdere ontwikkeling van het project.
-
-### Teamwork
-- De samenwerking tussen art en development verliep soepel.
-- Er werd goed afgestemd over implementatie van assets en technische mogelijkheden, waardoor onderdelen efficiënt geïntegreerd konden worden.
+## 08/04/2026
+Stand-up: presentation, assets
 
 ---
 
-##  Wat beter kan
-
-### Werkverdeling
-- De verdeling van werkzaamheden kan beter worden georganiseerd.
-- Sommige taken waren onduidelijk verdeeld, waardoor niet altijd direct duidelijk was wie verantwoordelijk was voor specifieke onderdelen.
-
-**Actie:**
-- Taken aan het begin van de sprint duidelijker verdelen en beter opvolgen tijdens de sprint.
+## 09/04/2026
+Stand-up: UI, hypebar  
+Stand-down: particles, animations
 
 ---
 
-##  Actiepunten
-
-| # | Actie | Eigenaar |
-|---|------|----------|
-| 1 | Taken duidelijker verdelen aan het begin van de sprint | Heel team |
-| 2 | Regelmatig controleren of de werkverdeling nog in balans is | Heel team |
-| 3 | Blijven communiceren tussen art en development | Heel team |
+## 10/04/2026
+Stand-up: feedback verwerken  
+Stand-down: planning + gameplay update
 
 ---
 
-##  Overig
-
-- De algemene sfeer binnen het team bleef positief gedurende de sprint.
-- Het team heeft vertrouwen in de huidige richting van het project.
-- De samenwerking tussen disciplines wordt gezien als één van de sterkste punten van deze sprint.
+## 13/04/2026
+Stand-up: UI mockups, shaders  
+Stand-down: UI, hypebar
 
 ---
 
-##  Volgende stap
-- Werkverdeling verder verbeteren en de sterke samenwerking behouden tijdens de volgende sprint.
+## 15/04/2026
+Stand-up: gameplay, shaders  
+Stand-down: lane system, hypebar
+
+---
+
+## 16/04/2026
+Stand-up: animaties, UI  
+Stand-down: full update
+
+---
+
+## 17/04/2026
+Stand-up: shaders, UI  
+Stand-down: assets, UI
+
+---
+
+## 20/04/2026
+Stand-up: UI, hypebar  
+Stand-down: lobby system
+
+---
+
+## 22/04/2026
+Stand-up: UI, lanes  
+Stand-down: prototype
+
+---
+
+## 23/04/2026
+Stand-up: presentatie  
+Stand-down: presentatie
+
+---
+
+## 24/04/2026
+Stand-up: planning  
+Stand-down: sprint review
+
+---
+
+## 06/05/2026
+Stand-up: UI, logo  
+Stand-down: intro, UI
+
+---
+
+## 07/05/2026
+Stand-up: intro, UI  
+Stand-down: storyboard
+
+---
+
+## 08/05/2026
+Stand-up: UI, logo
+
+---
+
+## 11/05/2026
+Stand-up: win/lose  
+Stand-down: mechanics
+
+---
+
+## 12/05/2026
+Stand-up: documentatie
+
+---
+
+## 13/05/2026
+Stand-up: GA, intro  
+Stand-down: camera, win/lose
+
+---
+
+## 18/05/2026
+Stand-up: flowchart, camera  
+Stand-down: UI, gameplay
+
+---
+
+## 19/05/2026
+Stand-up: documentatie
+
+---
+
+## 20/05/2026
+Stand-up: README, testing
+
+---
+
+## 21/05/2026
+Stand-up:  
+Stand-down:  
+
+---
+
+## 22/05/2026
+Stand-up: FINAL SPRINT  
+Stand-down: DELIVERY
+
+---
