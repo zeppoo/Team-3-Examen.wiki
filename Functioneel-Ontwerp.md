@@ -1,3 +1,6 @@
+![OnePager](https://github.com/user-attachments/assets/953970d1-56ac-4e72-b45a-f245d92e8220)
+
+
 ## Spelverloop
 
 Het spel begint met het scannen van een QR-code. Zodra je deze hebt gescand, kom je in de lobby terecht. Hier maken twee spelers zich klaar om te starten.
