@@ -47,3 +47,57 @@ Er is een win- en verliesmechanisme toegevoegd:
 - Wanneer ronde 10 wordt bereikt, winnen de spelers het spel
 
 Blijf gefocust, wissel effectief van rol en werk samen om alle rondes te overleven.
+
+## Game flowchart
+
+```mermaid 
+flowchart TD
+    %% =========================
+    %% Top Section
+    %% =========================
+    A([Start]) --> B[LobbyScreen]
+
+    B --> C[A QR Code is generated]
+    C --> D[Both players enter<br/>assigned different roles]
+    D --> E[A brief pause]
+
+    %% =========================
+    %% Round Start
+    %% =========================
+    E --> F[Round Counter starts]
+    E --> G[HypeBar starts half full]
+
+    F --> H[Symbols start coming<br/>into both lanes]
+
+    H --> I[Players work together<br/>to get everything on rhythm]
+
+    %% =========================
+    %% Input Check
+    %% =========================
+    G --> J{Correct Input?}
+    I --> J
+
+    J -- Yes --> K[Hype Bar goes up]
+    J -- No --> L[Hype Bar goes down]
+
+    %% =========================
+    %% HypeBar State
+    %% =========================
+    K --> M{HypeBar empty?}
+    L --> M
+
+    M -- Yes --> N([Game Over])
+
+    M -- No --> O[Hype Bar goes down]
+    O --> P{Round 10 is finished?}
+
+    %% =========================
+    %% Continue / Replay Logic
+    %% =========================
+    P -- No --> H
+
+    P -- Yes --> Q{Play Again?}
+
+    Q -- Yes --> D
+    Q -- No --> B
+```
