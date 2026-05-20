@@ -22,7 +22,7 @@ Het spel speelt zich af over drie rijstroken en maakt gebruik van dezelfde symbo
 
 Succes hangt af van goede coördinatie tussen rijstrookbesturing en ritmische precisie.
 
-<img width="1400" height="925" alt="Player 1 beweegt player 2" src="https://github.com/user-attachments/assets/7f992d4c-201e-401c-975a-89078f9e98a1" />
+![Player movement](https://github.com/user-attachments/assets/7f992d4c-201e-401c-975a-89078f9e98a1)
 
 
 ## Samenwerking
