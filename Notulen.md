@@ -1,6 +1,6 @@
 ## Sprint 1
 
-**Team:** Roy · Shannon· Nicolaas · Dylan · Safwan · Rein · Marinus
+**Team:** Roy · Shannon· Nico · Dylan · Safwan · Rein · Marinus
 
 ---
 
@@ -92,7 +92,7 @@
 
 ---
 
-## Nicolaas — artist / 3D
+## Nico— artist / 3D
 | Task | Estimate | Type |
 |------|----------|------|
 | Character 3D model maken | week 2–4 | 3D art |
@@ -119,7 +119,7 @@
 
 ## Sprint 2
 
-**Team:** Roy · Shannon· Nicolaas · Dylan · Safawn · Rein · Marinus
+**Team:** Roy · Shannon· Nico· Dylan · Safawn · Rein · Marinus
 
 ---
 
@@ -158,16 +158,16 @@
 | Scratchpad-iconen verfijnen (pijlen, uitlijning) | Shannon| ~1 dag | design |
 | Telefoon UI — knop + slider scratchpad | Shannon | ~2 dagen | design |
 | Instrument-iconen hergebruiken als player-identifier | Shannon| ~0,5 dag | design |
-| Mockup telefoon-scherm maken voor Nicolaas | Shannon| ~0,5 dag | design |
+| Mockup telefoon-scherm maken voor Nico| Shannon| ~0,5 dag | design |
 | Karakter-variaties (als tijd over) | Shannon| — | art |
 
 ---
 
-### Nicolaas — art
+### Nico— art
 | Task | Assignee | Estimate | Type |
 |------|----------|----------|------|
-| Nieuw room-/kamer-concept (simpele mock) | Nicolaas | week 1 | art |
-| Telefoon-scherm mockup (alleen telefoon) | Nicolaas | week 1 | art |
+| Nieuw room-/kamer-concept (simpele mock) | Nico| week 1 | art |
+| Telefoon-scherm mockup (alleen telefoon) | Nico | week 1 | art |
 
 ---
 
@@ -175,7 +175,7 @@
 | Task | Assignee | Estimate | Type |
 |------|----------|----------|------|
 | Crowd squiggle-animaties afpolitoeren | Roy | doorlopend | animatie |
-| Karakter terug in game (na Nicolaas-mockup) | Roy + Dylan | week 1 eind | programmeren |
+| Karakter terug in game (na Nico-mockup) | Roy + Dylan | week 1 eind | programmeren |
 | Dubbel-actie feedback visualiseren (ideeën schetsen) | Roy | nvt. | design |
 
 ---
