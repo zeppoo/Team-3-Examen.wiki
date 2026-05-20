@@ -289,3 +289,60 @@
 
 ## ➡️ Volgende stap
 - Sprint-kaartjes aanmaken op basis van bovenstaande actiepunten.
+
+# Sprint 2 Retrospective Verslag
+
+**Datum:** 24 april 2026  
+**Type:** Sprint Retrospective  
+
+---
+
+## ✅ Wat ging goed
+
+### Communicatie & Samenwerking
+- De communicatie tussen het art-team en de developers verliep goed tijdens deze sprint.
+- Er was een sterke samenwerking tussen beide disciplines, waardoor ideeën en feedback snel konden worden uitgewisseld.
+- De samenhorigheid binnen het team werd als positief ervaren.
+- Teamleden hielpen elkaar waar nodig en werkten gezamenlijk aan oplossingen.
+
+### Visuals & Art
+- Het team is erg tevreden over de visuele uitstraling van de game.
+- De stijl en presentatie sluiten goed aan bij het oorspronkelijke concept en geven vertrouwen in de verdere ontwikkeling van het project.
+
+### Teamwork
+- De samenwerking tussen art en development verliep soepel.
+- Er werd goed afgestemd over implementatie van assets en technische mogelijkheden, waardoor onderdelen efficiënt geïntegreerd konden worden.
+
+---
+
+## ⚠️ Wat beter kan
+
+### Werkverdeling
+- De verdeling van werkzaamheden kan beter worden georganiseerd.
+- Sommige taken waren onduidelijk verdeeld, waardoor niet altijd direct duidelijk was wie verantwoordelijk was voor specifieke onderdelen.
+
+**Actie:**
+- Taken aan het begin van de sprint duidelijker verdelen en beter opvolgen tijdens de sprint.
+
+---
+
+## 📌 Actiepunten
+
+| # | Actie | Eigenaar |
+|---|------|----------|
+| 1 | Taken duidelijker verdelen aan het begin van de sprint | Heel team |
+| 2 | Regelmatig controleren of de werkverdeling nog in balans is | Heel team |
+| 3 | Blijven communiceren tussen art en development | Heel team |
+
+---
+
+## 📝 Overig
+
+- De algemene sfeer binnen het team bleef positief gedurende de sprint.
+- Het team heeft vertrouwen in de huidige richting van het project.
+- De samenwerking tussen disciplines wordt gezien als één van de sterkste punten van deze sprint.
+
+---
+
+## ➡️ Volgende stap
+- Werkverdeling verder verbeteren en de sterke samenwerking behouden tijdens de volgende sprint.
