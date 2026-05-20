@@ -9,6 +9,9 @@ Aan het begin van het spel krijgt iedere speler een unieke rol:
 
 Na elke ronde wisselen de rollen, zodat beide spelers afwisselend beide verantwoordelijkheden ervaren.
 
+![Multiplayer Connection](https://github.com/user-attachments/assets/ee775b0d-4652-47ec-a4fd-ee700644d2eb)
+
+
 ## Gameplay
 
 Het spel speelt zich af over drie rijstroken en maakt gebruik van dezelfde symbolen als in de huidige versie.
