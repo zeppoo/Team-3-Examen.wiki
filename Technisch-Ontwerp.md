@@ -146,7 +146,7 @@ Start Unity
 
 ---
 
-<img width="1419" height="868" alt="image" src="https://github.com/user-attachments/assets/52235bd3-7c22-4eb4-b72d-0de18b207a64" />
+![Connection mode](https://github.com/user-attachments/assets/52235bd3-7c22-4eb4-b72d-0de18b207a64)
 
 <img width="660" height="426" alt="image" src="https://github.com/user-attachments/assets/4bbe7b2e-33b1-42f7-9e55-4b69842a8a38" />
 
