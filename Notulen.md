@@ -200,7 +200,7 @@
 
 ---
 
-## ✅ Wat ging goed
+##  Wat ging goed
 
 ### Communicatie & Samenwerking
 - De communicatie is aanzienlijk verbeterd ten opzichte van de vorige sprint.
