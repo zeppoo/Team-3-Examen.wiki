@@ -219,7 +219,7 @@
 
 ---
 
-## ⚠️ Wat beter kan
+## Wat beter kan
 
 ### Zichtbaarheid van voortgang
 - Teamleden delen tussentijdse resultaten te weinig.
@@ -267,7 +267,7 @@
 
 ---
 
-## 📌 Actiepunten
+##  Actiepunten
 
 | # | Actie | Eigenaar |
 |---|------|----------|
@@ -279,7 +279,7 @@
 
 ---
 
-## 📝 Overig
+##  Overig
 
 - De motivatievermindering tijdens de vakantieweek was begrijpelijk en niet structureel.
 - De komende twee weken zijn volledig beschikbaar voor ontwikkeling.
@@ -287,7 +287,7 @@
 
 ---
 
-## ➡️ Volgende stap
+##  Volgende stap
 - Sprint-kaartjes aanmaken op basis van bovenstaande actiepunten.
 
 # Sprint 2 Retrospective Verslag
@@ -297,7 +297,7 @@
 
 ---
 
-## ✅ Wat ging goed
+## Wat ging goed
 
 ### Communicatie & Samenwerking
 - De communicatie tussen het art-team en de developers verliep goed tijdens deze sprint.
@@ -315,7 +315,7 @@
 
 ---
 
-## ⚠️ Wat beter kan
+##  Wat beter kan
 
 ### Werkverdeling
 - De verdeling van werkzaamheden kan beter worden georganiseerd.
@@ -326,7 +326,7 @@
 
 ---
 
-## 📌 Actiepunten
+##  Actiepunten
 
 | # | Actie | Eigenaar |
 |---|------|----------|
@@ -336,7 +336,7 @@
 
 ---
 
-## 📝 Overig
+##  Overig
 
 - De algemene sfeer binnen het team bleef positief gedurende de sprint.
 - Het team heeft vertrouwen in de huidige richting van het project.
@@ -344,5 +344,5 @@
 
 ---
 
-## ➡️ Volgende stap
+##  Volgende stap
 - Werkverdeling verder verbeteren en de sterke samenwerking behouden tijdens de volgende sprint.
