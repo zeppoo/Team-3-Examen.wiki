@@ -61,6 +61,13 @@ Er is een win- en verliesmechanisme toegevoegd:
 
 Blijf gefocust, wissel effectief van rol en werk samen om alle rondes te overleven.
 
+Om de scores bij te houden heb je de hypebar! De hype-balk is je score. Als deze 0 bereikt, is het spel voorbij. Als het maximum bereikt, explodeert het! Als u dit doet, wordt er een nieuwe coole animatie afgespeeld, die laat zien dat het goed met u gaat.
+![HypeBar Score](https://github.com/user-attachments/assets/bae4c244-0e11-49c5-90f3-1a94a109c85d)
+
+Bovendien geldt: hoe hoger je score, hoe meer opwinding je zult zien. De disco zal veel meer licht hebben en er zullen ook deeltjes voorbij flitsen. Je ziet de mensen dansen van opwinding. Je zult voelen hoe extreem de vibraties worden.
+![HypeBarValue](https://github.com/user-attachments/assets/5490a03d-235d-4011-8935-640ab51e53a2)
+
+
 ## Game flowchart
 
 ```mermaid 
