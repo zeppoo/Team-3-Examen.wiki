@@ -30,7 +30,9 @@ Het spel speelt zich af over drie rijstroken en maakt gebruik van dezelfde symbo
 
 Succes hangt af van goede coördinatie tussen rijstrookbesturing en ritmische precisie.
 
-![Player movement](https://github.com/user-attachments/assets/7f992d4c-201e-401c-975a-89078f9e98a1)
+![Player movement](https://github.com/user-attachments/assets/508d9e57-3530-4338-9c33-cd3ecffc61f3)
+
+
 
 
 ## Samenwerking
