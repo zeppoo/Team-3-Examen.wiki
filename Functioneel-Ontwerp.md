@@ -79,3 +79,12 @@ Hoe hoger je score, hoe meer er gebeurt in de disco:
 - Het publiek danst uitbundiger
 - De vibraties worden sterker en intenser
 ![HypeBarValue](https://github.com/user-attachments/assets/5490a03d-235d-4011-8935-640ab51e53a2)
+
+
+## Extra Informatie
+
+Een functie die we niet echt in de game konden verwerken, was de mogelijkheid om de muziek te kiezen die wordt afgespeeld. Zelfs de muziek importeren om actief de bps te kunnen scannen en het spel zijn ritme te laten matchen.
+![Music selection](https://github.com/user-attachments/assets/52b19345-717c-4d4b-8b86-25bf853efceb)
+
+Om de hele spelscène te laten zien, is er bovendien een camera die de hele tijd naar rechts en naar links gaat.
+![Camera panning](https://github.com/user-attachments/assets/6cc404c5-d1a2-416b-9a20-bcb8d98837b1)
