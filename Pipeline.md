@@ -1,302 +1,269 @@
-# Pipeline Overzicht (Uitgebreid)
+# Game Productie Pipeline
 
-## 1. User Story
-Het proces begint met een **user story** waarin de wensen en doelen van de gebruiker worden vastgelegd.
+---
 
-## 2. Asset List
-Op basis hiervan wordt een **asset list** gemaakt met alle benodigde assets:
-- 3D assets
-- 2D/UI assets
+## Team
+
+| Persoon | Rol |
+|---------|-----|
+| **Dylan** | Lead Artist · 3D omgevingen & props |
+| **Shannon** | 2D & UI assets |
+| **Nico** | Character assets |
+| **Roy** | VFX & effect animaties |
+
+---
+
+## Art Pipeline
+
+### 1. User Story
+Spelersdoelen worden vastgelegd als user stories om alle ontwerpkeuzes te verankeren. Deze bepalen de asset list en de scope, voordat er iets gemaakt wordt.
+
+### 2. Asset List
+Alles wat gemaakt moet worden, afgeleid uit de user stories:
+
+- 3D assets (omgeving, props)
+- 2D / UI assets
 - Characters
 - Animaties
-- Effects (VFX)
-- Audio (optioneel)
+- VFX
+- Audio *(optioneel)*
+
+### 3. Concept Art *(iteratief)*
+Alle assets beginnen hier, ongeacht het type.
+
+1. Eerste ontwerpen worden gemaakt
+2. Feedback verzamelen binnen het team
+3. Iteraties uitvoeren totdat het goedgekeurd is
+
+**Output:** Definitief ontwerp per asset
 
 ---
 
-## 3. Concept Art (Iteratief)
-Alle assets starten met **concept art**:
-- Eerste ontwerpen worden gemaakt
-- Feedback wordt verzameld
-- Iteraties worden uitgevoerd
+## Productie — Parallelle Tracks
 
-➡️ Output: **Final Design**
+### 3D Assets — Omgeving & Props · *Dylan*
 
----
-
-## 4. Productie per Asset Type
-
-### 4.1 3D Assets (Environment/Props) — *Dylan*
-**Pipeline:**
-1. Modelen (bijv. in Maya/Blender)
+1. Modelen in Maya / Blender
 2. Texturen maken
 3. Export naar Unity
 4. Implementatie in scene
 
 **Verantwoordelijkheden:**
-- Dylan maakt en levert 3D assets
-- Dylan bouwt scenes op in Unity
-- Dylan implementeert art assets in de game
+- Maakt en levert alle 3D assets
+- Bouwt scenes op in Unity
+- Implementeert art assets in de game
+- Kwaliteitscontrole als lead artist
 
 ---
 
-### 4.2 2D & UI Assets — *Shannon*
-**Pipeline:**
+### 2D & UI Assets · *Shannon*
+
 1. Ontwerp UI / 2D elementen
-2. Export (PNG/SVG/etc.)
-3. Implementatie in Unity UI system
+2. Export als PNG / SVG
+3. Integratie in Unity Canvas / UI systeem
 
 **Verantwoordelijkheden:**
-- Shannon maakt en levert alle 2D en UI assets
-- Integratie in Unity (Canvas/UI)
+- Maakt en levert alle 2D en UI assets
+- Unity Canvas integratie
 
 ---
 
-### 4.3 Character Assets — *Nico*
-**Pipeline (voorbeeld uitgebreid):**
-1. **Modeling (Maya)**  
-   → Character model wordt gemaakt  
-2. **Rigging (Maya)**  
-   → Skelet + controls toevoegen  
-3. **Texturing**  
-   → Materials & textures maken  
-4. **Export naar Unity**  
-   → In de juiste **character map** plaatsen  
-5. **Per character structuur:**
+### Character Assets · *Nico*
+
+1. Modelen in Maya
+2. Rigging — skelet & controls toevoegen
+3. Texturing — materials & texture maps
+4. Export naar Unity character map
+5. Animaties aanleveren per character
+
+**Bestandsstructuur per character:**
+```
 /CharacterNaam/
 ├── Model
 ├── Rig
 ├── Textures
 ├── Animations
 └── Prefab
+```
 
 **Verantwoordelijkheden:**
-- Nico maakt en levert complete character assets:
-- Model
-- Rig
-- Textures
-- Animaties
+- Volledige character pipeline: model → rig → textures → animaties
 
 ---
 
-### 4.4 Animaties (Characters & Effects)
+### VFX & Effect Animaties · *Roy*
 
-**Character Animaties Pipeline:**
-1. Model wordt gemaakt (bijv. Maya)
-2. Rigging wordt toegevoegd
-3. Animaties worden gemaakt
-4. Export naar Unity
-5. Animator Controller instellen
-6. Koppeling met scripts (bijv. movement, states)
-
-**Extra stappen:**
-- Integratie met gameplay scripts
-- State machines instellen
-- Blend trees (indien nodig)
-
----
-
-### 4.5 VFX / Effect Animaties — *Roy*
-**Pipeline:**
 1. Effect animaties maken
 2. Spritesheets genereren
 3. Importeren in Unity
-4. Implementeren (Particle Systems / shaders)
+4. Implementeren via Particle Systems / shaders
 
 **Verantwoordelijkheden:**
-- Roy maakt effect animaties
-- Roy levert spritesheets
-- Implementatie van effecten in Unity
+- Maakt effect animaties en levert spritesheets
+- VFX implementatie in Unity
 
 ---
 
-## 5. Implementatie (Unity)
+## Unity Integratie
 
-Alle assets komen samen in Unity:
+Alle tracks komen hier samen.
 
-### Taken:
-- Importeren van assets
-- Prefabs maken
-- Scenes opbouwen
-- Animaties koppelen
-- Scripts koppelen
-
-### Denk aan:
-- Animatie controllers
-- Events (bijv. footsteps, hits)
-- VFX koppeling aan animaties
-- UI interactie
+| Taak | Detail |
+|------|--------|
+| Assets importeren | Alle 3D, 2D, character, VFX assets |
+| Prefabs aanmaken | Herbruikbare game objecten |
+| Scenes opbouwen | Omgevingen samenstellen |
+| Animaties koppelen | Animator controllers, state machines, blend trees |
+| Scripts koppelen | Beweging, states, events (voetstappen, treffers) |
+| VFX koppelen | Particle systems aan animatie events |
+| UI interactie | Canvas, input, feedback |
 
 ---
 
-## 6. Polish & Testing (Iteratief)
+## Polish & Testing *(iteratief)*
 
-Iteratieve fase:
-- **Polish:** visuele verbeteringen
-- **Testing:** bugs en gameplay checken
+Herhalen totdat de kwaliteit voldoet.
 
-Herhalen totdat:
-➡️ Kwaliteit voldoet
+**Polish**
+- Visuele verbeteringen
+- UX verfijning
+- Performance optimalisatie
 
----
+**Testing**
+- Bugcontrole
+- Gameplay review
+- Stijlconsistentie controleren
 
-## 7. Validatie / Controle
-
-**Lead Artist (Dylan):**
-- Controleert:
-- Of assets correct zijn geïmplementeerd
-- Of stijl consistent is
-- Of performance goed is
+> Lead Artist (Dylan) keurt de implementatie, visuele consistentie en performance goed.
 
 ---
 
-## 8. Done
-Wanneer alles:
-- Correct werkt
-- Getest is
-- Gepolijst is
+## Klaar
 
+Asset is correct · getest · gepolijst.
 
-## 9. Development Pipeline (Iteratief)
+---
+---
 
-### 9.1 Team Discussie & Taakverdeling
-Het development proces begint met een gezamenlijke bespreking met het hele team.
+## Development Pipeline
 
-**Doelen:**
-- Bespreken wat er moet gebeuren
-- Features en requirements bepalen
-- Rollen verdelen
-- Beslissen wie wat ontwerpt
+### 9.1 Team Bespreking & Taakverdeling
+
+Kickoff met het hele team voordat er begonnen wordt.
+
+- Bepalen wat er gedaan moet worden
+- Rollen en eigenaarschap verdelen
 - Prioriteiten stellen
+- Scope vaststellen
 
-**Output:**  
-Duidelijke taakverdeling + project scope
+**Output:** Duidelijke taakverdeling + projectscope
 
 ---
 
 ### 9.2 User Stories
-Na de eerste bespreking worden user stories opgesteld om functionaliteiten en gebruikersdoelen concreet te maken.
 
-**Doel:**
-- Features vertalen naar development taken
-- Gebruikersbehoeften definiëren
-- Scope structureren
-- Prioriteiten bepalen
+Spelersdoelen vertalen naar concrete development taken.
+
+Schrijf als: *"Als speler wil ik [X] zodat [Y]."*
 
 **Voorbeelden:**
-- Als speler wil ik kunnen bewegen zodat ik de wereld kan verkennen  
-- Als speler wil ik duidelijke UI feedback zodat ik informatie begrijp  
+- Als speler wil ik kunnen bewegen zodat ik de wereld kan verkennen
+- Als speler wil ik duidelijke UI feedback zodat ik begrijp wat er gebeurt
 
 ---
 
 ### 9.3 Planning & Voorbereiding
-Alle ideeën worden vervolgens uitgewerkt in een concreet plan.
 
-**Pipeline:**
-1. Planning op papier uitwerken  
-2. Systems en mechanics uitschrijven  
-3. Wireframes / flowcharts maken  
-4. Technische haalbaarheid controleren  
+Ideeën omzetten in een concreet plan voordat er code geschreven wordt.
 
-**Output:**  
-Development roadmap
+1. Planning op papier / document uitwerken
+2. Systems en mechanics uitschrijven
+3. Wireframes en flowcharts maken
+4. Technische haalbaarheid controleren
+
+**Output:** Development roadmap
 
 ---
 
-### 9.4 Brainstorm Fase
-In deze fase worden creatieve en technische oplossingen onderzocht.
+### 9.4 Brainstorm
 
-**Focus:**
+Creatieve en technische oplossingen verkennen voordat er beslissingen genomen worden.
+
 - Gameplay ideeën
 - Mechanica
 - UX flow
-- Design oplossingen
+- Designoplossingen
 - Technische aanpak
-- Mogelijke risico’s
+- Risico's in kaart brengen
 
-**Doel:**  
-De beste richting bepalen vóór productie
+**Doel:** De beste richting bepalen voordat de productie begint.
 
 ---
 
-### 9.5 Prototype Ontwikkeling
-Een eerste prototype wordt gebouwd om te controleren of het concept daadwerkelijk werkt.
+### 9.5 Prototype
 
-**Doelen:**
+Een eerste versie bouwen om te bewijzen dat het concept daadwerkelijk werkt.
+
+**Uitgangspunt: functionaliteit boven afwerking.** Snel itereren — problemen vroeg ontdekken.
+
 - Core gameplay testen
-- Functionaliteit controleren
 - Systems valideren
 - Technische haalbaarheid bewijzen
-
-**Belangrijk:**
-- Functionaliteit boven afwerking
 - Snel itereren
-- Problemen vroeg ontdekken
 
 ---
 
 ### 9.6 Testing & User Testing
-Wanneer het prototype werkt, volgt testing.
 
-**Soorten tests:**
-- Interne tests
-- Gameplay tests
-- Bug testing
-- User testing (indien nodig)
+Zodra het prototype werkt, grondig testen.
 
-**Doel:**
-- Werkt het technisch?
-- Begrijpt de gebruiker het?
-- Is de feature effectief?
-- Zijn er problemen?
+| Type | Focus |
+|------|-------|
+| Interne tests | Werkt het technisch? |
+| Gameplay tests | Voelt het goed aan? |
+| Bugtesting | Wat gaat er kapot? |
+| User testing | Begrijpt de speler het? |
 
 ---
 
 ### 9.7 Feedback Verzamelen
-Na testing wordt feedback verzameld van alle relevante partijen.
 
-**Bronnen:**
-- Teamleden
-- Leads
-- Testers
-- Gebruikers
+Input ophalen bij alle betrokkenen na het testen.
 
-**Focus:**
-- Gameplay
-- Bugs
-- UX
-- Performance
-- Design keuzes
+**Bronnen:** teamleden · leads · testers · gebruikers
 
-**Output:**  
-Lijst met verbeterpunten
+**Aandachtspunten:** gameplay · bugs · UX · performance · designkeuzes
+
+**Output:** Geprioriteerde lijst met verbeterpunten
 
 ---
 
-### 9.8 Updates & Iteraties
-Op basis van feedback worden aanpassingen gedaan.
+### 9.8 Updates & Iteraties *(herhalen indien nodig)*
 
-**Pipeline:**
-1. Problemen analyseren  
-2. Features verbeteren  
-3. Bugs oplossen  
-4. User experience aanpassen  
-5. Opnieuw testen  
+Feedback systematisch verwerken.
 
-**Belangrijk:**  
-Dit proces kan meerdere keren worden herhaald totdat de kwaliteit voldoet.
+1. Problemen analyseren
+2. Features verbeteren
+3. Bugs oplossen
+4. User experience aanpassen
+5. Opnieuw testen
+
+> Deze cyclus herhaalt zich totdat de kwaliteit voldoet. Daarna volgt de Polish fase.
 
 ---
 
 ### 9.9 Polish
-In de laatste fase wordt alles verfijnd.
 
-**Focus:**
-- Visual polish
+De laatste ronde waarin alles verfijnd wordt.
+
+- Visuele polish
 - UX verbeteringen
 - Performance optimalisatie
 - Bug fixing
-- Consistentie binnen projectstijl
+- Stijlconsistentie
+- Stabiliteit
 
-**Doel:**  
-Een stabiel, gebruiksvriendelijk en afgewerkt eindproduct opleveren
+**Doel:** Een stabiel, gebruiksvriendelijk en volledig afgewerkt product dat klaar is om te lanceren.
+
+---
+
