@@ -6,6 +6,9 @@
 
 | Persoon | Rol |
 |---------|-----|
+| **Safwan** | Lead dev|
+| **Rein ** | Git master |
+| **Marinus** | Scrum master |
 | **Dylan** | Lead Artist · 3D omgevingen & props |
 | **Shannon** | 2D & UI assets |
 | **Nico** | Character assets |
