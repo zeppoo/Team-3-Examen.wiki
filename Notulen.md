@@ -342,7 +342,7 @@ Iedere artist maakt een eigen moodboard.
 
 # Sprint Reviews
 
-## Sprint Review 1
+## Sprint Retrospective 1
 
 **Positief:**
 - Gamebasis is solide
@@ -365,7 +365,7 @@ Iedere artist maakt een eigen moodboard.
 
 ---
 
-## Sprint Review 2
+## Sprint Retrospective 2
 
 **Positief:**
 - Art is sterk
@@ -388,7 +388,7 @@ Iedere artist maakt een eigen moodboard.
 
 ---
 
-## Sprint Review 3
+## Sprint Retrospective 3
 
 **Positief:**
 - Rollenverdeling werkt beter
@@ -403,9 +403,9 @@ Iedere artist maakt een eigen moodboard.
 
 ---
 
-# Retrospectives
+# Sprint Feedback/Review
 
-## Retrospective Sprint 1
+## Sprint 1 Feedback
 
 - Meer focus op samenwerking noodzakelijk
 - UI moet duidelijker en groter
@@ -417,7 +417,7 @@ Iedere artist maakt een eigen moodboard.
 
 ---
 
-## Retrospective Sprint 2
+## Sprint 2 Feedback
 
 - Art is van hoog niveau — dit vasthouden
 - Gameplay is nog onduidelijk voor buitenstaanders
@@ -429,7 +429,7 @@ Iedere artist maakt een eigen moodboard.
 
 ---
 
-## Retrospective Sprint 3
+## Sprint 3 Feedback
 
 - Rollenverdeling is een duidelijke verbetering
 - Communicatie tussen spelers is nu meer vereist
